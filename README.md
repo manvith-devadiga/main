@@ -1,8 +1,6 @@
 # main
 mkd
-dgf
-dzgdg
-hii
+dg
 cghj
 jhg
 cgj
@@ -10,3 +8,4 @@ gh
 gfh
 nj
 k
+fghf
